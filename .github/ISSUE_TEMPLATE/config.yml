@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and screenshots
+    url: https://github.com/nagi-hq/nagi/discussions
+    about: Ask for help or show your setup.

@@ -1,0 +1,44 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where does it happen?
+      options:
+        - The live ISO
+        - The ISO's installer
+        - Nagi installed from the ISO
+        - Nagi installed with setup.sh
+        - A theme port
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: method
+    attributes:
+      label: ISO version and install method
+      description: Only for the ISO. The date in its file name, and online or offline.
+      placeholder: 2026.12.23, online
+  - type: input
+    id: hardware
+    attributes:
+      label: Computer and graphics card
+      description: For display, driver or startup problems.
+      placeholder: ThinkPad T14, AMD Radeon 780M
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        ISO installer: `/var/log/nagi-install.log`. setup.sh: `~/nagi-install.log`.
+        Logs can contain your username and computer name. Remove anything you don't want to be public.
+      render: text
