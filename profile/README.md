@@ -12,7 +12,7 @@
 
 <br>
 
-| [nagi-theme](https://github.com/nagi-hq/nagi-theme) | [nagi](https://github.com/nagi-hq/nagi) | [nagi-iso](https://github.com/nagi-hq/nagi-iso) |
+| <a href="https://github.com/nagi-hq/nagi-theme"><img alt="nagi-theme" src="https://img.shields.io/badge/colors-nagi--theme-a2c9fd?style=for-the-badge&labelColor=0a131d&color=a2c9fd"></a> | <a href="https://github.com/nagi-hq/nagi"><img alt="nagi" src="https://img.shields.io/badge/desktop-nagi-9fd3b0?style=for-the-badge&labelColor=0a131d&color=9fd3b0"></a> | <a href="https://github.com/nagi-hq/nagi-iso"><img alt="nagi-iso" src="https://img.shields.io/badge/install-nagi--iso-d6bee4?style=for-the-badge&labelColor=0a131d&color=d6bee4"></a> |
 |:---|:---|:---|
 | **The colors.** 23 of them, each with a Japanese name, ported to 25 editors, terminals and tools. | **The desktop.** COSMIC, terminal and editor in one look, for an Arch Linux you already have. | **The ISO.** An Arch-based system with the Nagi desktop ready to use. Try it live, then install it. No release yet. |
 
