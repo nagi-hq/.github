@@ -1,19 +1,28 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nagi-hq/.github/main/profile/sea-nagi.svg">
+  <img src="https://raw.githubusercontent.com/nagi-hq/.github/main/profile/sea-asa.svg" width="100%" alt="凪 Dead calm. Ripples on the sea settle until the water is a mirror.">
+</picture>
+
+<br>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nagi-hq/nagi-theme/main/assets/logo.png" width="120" alt="Nagi logo">
+  <b>Nagi</b> (凪) is the stillness at sea when the wind dies.<br>
+  It is a quiet color scheme, and a desktop built around it.
 </p>
 
-<h3 align="center">凪 Nagi</h3>
+<br>
 
-<p align="center"><i>Dead calm.</i></p>
+| [nagi-theme](https://github.com/nagi-hq/nagi-theme) | [nagi](https://github.com/nagi-hq/nagi) | [nagi-iso](https://github.com/nagi-hq/nagi-iso) |
+|:---|:---|:---|
+| **The colors.** 23 of them, each with a Japanese name, ported to 25 editors, terminals and tools. | **The desktop.** COSMIC, terminal and editor in one look, for an Arch Linux you already have. | **The USB stick.** The same desktop, to try or install on an empty disk. No release yet. |
 
-Nagi (凪) is the stillness at sea when the wind dies. It is a quiet color scheme, and a desktop built around it.
+<br>
 
-| You want | Go to |
-|---|---|
-| The colors, in your editor, terminal and other apps | [nagi-theme](https://github.com/nagi-hq/nagi-theme) |
-| The whole desktop, on an Arch Linux you already have | [nagi](https://github.com/nagi-hq/nagi) |
-| The whole desktop on a USB stick, to try or install (no release yet) | [nagi-iso](https://github.com/nagi-hq/nagi-iso) |
+<img src="https://raw.githubusercontent.com/nagi-hq/nagi/main/assets/desktop.png" alt="The Nagi desktop" width="100%">
 
-There are two variants: **Nagi**, which is dark, and **Nagi Asa** (朝, morning), its light twin.
+<br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/nagi-hq/nagi/main/assets/desktop.png" alt="The Nagi desktop" width="100%"></p>
+<p align="center">
+  Dark is <b>Nagi</b>. Light is <b>Nagi Asa</b> (朝, morning).<br>
+  This page follows your GitHub theme: switch it to light, and the sun comes up.
+</p>
