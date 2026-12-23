@@ -12,6 +12,7 @@ Nagi (凪) is the stillness at sea when the wind dies. It is a quiet color schem
 |---|---|
 | The colors, in your editor, terminal and other apps | [nagi-theme](https://github.com/nagi-hq/nagi-theme) |
 | The whole desktop, on an Arch Linux you already have | [nagi](https://github.com/nagi-hq/nagi) |
+| The whole desktop on a USB stick, to try or install (no release yet) | [nagi-iso](https://github.com/nagi-hq/nagi-iso) |
 
 There are two variants: **Nagi**, which is dark, and **Nagi Asa** (朝, morning), its light twin.
 
